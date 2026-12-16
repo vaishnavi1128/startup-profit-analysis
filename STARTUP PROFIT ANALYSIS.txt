@@ -1,0 +1,13 @@
+-- PROJECT: STARTUP PROFIT ANALYSIS
+-- PURPOSE: Retrieve startup dataset from MySQL database
+
+-- Step 1: Select the project database
+USE project_profit_analysis;
+
+-- Step 2: Retrieve all records from the startup table
+SELECT *
+FROM startup;
+
+-- Step 3: Check the total number of startup records
+SELECT COUNT(*) AS total_startups
+FROM startup;
